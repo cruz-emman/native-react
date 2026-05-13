@@ -8,6 +8,8 @@ const SafeAreaView = styled(RNSafeAreaView)
 export default function App() {
     return (
         <SafeAreaView className="flex-1 bg-background p-5">
+            <Text className="text-7xl font-sans-extrabold">Home</Text>
+            <Text className="text-7xl font-">Home</Text>
             <Text className="text-xl font-bold text-success">
                 Welcome to Nativewind WASDSemmas!
             </Text>

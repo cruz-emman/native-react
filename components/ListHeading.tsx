@@ -1,10 +1,15 @@
-import { View, Text } from 'react-native'
+import { View, Text, TouchableOpacity } from 'react-native'
 import React from 'react'
 
-const ListHeading = () => {
+const ListHeading = ({ title }: ListHeadingProps) => {
     return (
-        <View>
-            <Text>ListHeading</Text>
+        <View className='list-head'>
+            <Text className='list-title'>{title}</Text>
+            <TouchableOpacity className='list-action'>
+                <Text className='list-action-text'>
+                    View All
+                </Text>
+            </TouchableOpacity>
         </View>
     )
 }
